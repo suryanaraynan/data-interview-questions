@@ -1,0 +1,20 @@
+{
+  "number": 5,
+  "rank": 5,
+  "date": "2026-12-02",
+  "slug": "005-rolling-average-running-total",
+  "question": "Calculate a 7-day rolling average and a running total with window functions.",
+  "short_title": "7-day rolling average and running total",
+  "topic": "sql",
+  "roles": [
+    "analyst",
+    "scientist",
+    "engineer"
+  ],
+  "tier": 1,
+  "tracks": [
+    "data-analyst",
+    "data-scientist",
+    "data-engineer"
+  ]
+}
