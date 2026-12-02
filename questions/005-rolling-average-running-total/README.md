@@ -1,6 +1,8 @@
 # Q-005: Calculate a 7-day rolling average and a running total with window functions.
 
 <!-- NAV:START -->
+> **Prep pages:** [Data Analyst (DA)](../../prep/data-analyst.md) · [Data Scientist (DS)](../../prep/data-scientist.md) · [Data Engineer (DE)](../../prep/data-engineer.md)  
+> **More SQL:** [← Q-003](../003-inner-vs-left-join/) · (latest) → · [all questions](../../README.md#prep-by-interview-type)
 <!-- NAV:END -->
 
 **Roles:** Analyst · Scientist · Engineer · **Topic:** SQL (window functions, frames) · **How often it's asked:** Tier 1. Window-function questions take #4, #5 and #9 in Dataford's frequency-ranked top-50 SQL list, the related "Employee Earnings" question in Exponent's data-engineering list has 76 candidate answers, and LearnSQL's article on SQL metrics from real interviews is also cited; sources are in [`questions.json`](../../questions.json).

@@ -2,7 +2,7 @@
 
 SQL, statistics, experiments, ML and product sense.
 
-**4 of 76 questions answered** · **0 case files** · Tier 1 = asked most often, so start there.
+**5 of 76 questions answered** · **0 case files** · Tier 1 = asked most often, so start there.
 
 ← [All interview types](../README.md#prep-by-interview-type)
 
@@ -12,7 +12,7 @@ SQL, statistics, experiments, ML and product sense.
 - [What is a p-value? Explain it to a non-technical person.](../questions/002-what-is-a-p-value/)
 - [INNER JOIN vs LEFT JOIN: when do you use each, and what goes wrong with LEFT JOIN filters?](../questions/003-inner-vs-left-join/)
 - [Explain the bias-variance trade-off. How do you diagnose overfitting?](../questions/004-bias-variance-trade-off/)
-- Calculate a 7-day rolling average and a running total with window functions. *(answer coming)*
+- [Calculate a 7-day rolling average and a running total with window functions.](../questions/005-rolling-average-running-total/)
 - How would you design an A/B test? Walk through hypothesis, metric, sample size and duration. *(answer coming)*
 - Tell me about a time you made a mistake. *(answer coming)*
 - Find and remove duplicate rows, keeping the first record. *(answer coming)*
@@ -42,7 +42,7 @@ SQL, statistics, experiments, ML and product sense.
 
 - [Find the highest-paid employee in each department. Then the top 3. What changes with ties?](../questions/001-top-earner-per-department/) · tier 1
 - [INNER JOIN vs LEFT JOIN: when do you use each, and what goes wrong with LEFT JOIN filters?](../questions/003-inner-vs-left-join/) · tier 1
-- Calculate a 7-day rolling average and a running total with window functions. *(answer coming)* · tier 1
+- [Calculate a 7-day rolling average and a running total with window functions.](../questions/005-rolling-average-running-total/) · tier 1
 - Find and remove duplicate rows, keeping the first record. *(answer coming)* · tier 1
 - Calculate month-over-month growth in revenue or active users. *(answer coming)* · tier 1
 - Calculate 30-day user retention by signup cohort. *(answer coming)* · tier 1

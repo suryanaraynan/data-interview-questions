@@ -26,13 +26,13 @@ Role coverage: **Analyst** (SQL, metrics, BI), **Scientist** (stats, experiments
 
 | Interview | Questions answered | Case files | Prep page |
 |---|---:|---:|---|
-| Data Analyst (DA) | 3 / 60 | 0 | [Open](prep/data-analyst.md) |
-| Data Scientist (DS) | 4 / 76 | 0 | [Open](prep/data-scientist.md) |
-| Data Engineer (DE) | 2 / 51 | 0 | [Open](prep/data-engineer.md) |
+| Data Analyst (DA) | 4 / 60 | 0 | [Open](prep/data-analyst.md) |
+| Data Scientist (DS) | 5 / 76 | 0 | [Open](prep/data-scientist.md) |
+| Data Engineer (DE) | 3 / 51 | 0 | [Open](prep/data-engineer.md) |
 | ML / AI Engineer (ML) | 1 / 40 | 0 | [Open](prep/ml-engineer.md) |
 | Statistics & Experimentation (Stats) | 1 / 22 | 0 | [Open](prep/statistics.md) |
 
-### Answered so far: 4
+### Answered so far: 5
 
 **SQL**
 
@@ -40,6 +40,7 @@ Role coverage: **Analyst** (SQL, metrics, BI), **Scientist** (stats, experiments
 |---:|---|---|:---:|
 | 001 | [Find the highest-paid employee in each department. Then the top 3. What changes with ties?](questions/001-top-earner-per-department/) | `DA` `DS` `DE` | 1 |
 | 003 | [INNER JOIN vs LEFT JOIN: when do you use each, and what goes wrong with LEFT JOIN filters?](questions/003-inner-vs-left-join/) | `DA` `DS` `DE` | 1 |
+| 005 | [Calculate a 7-day rolling average and a running total with window functions.](questions/005-rolling-average-running-total/) | `DA` `DS` `DE` | 1 |
 
 **Statistics**
 
