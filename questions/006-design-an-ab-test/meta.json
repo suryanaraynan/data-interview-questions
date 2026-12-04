@@ -1,0 +1,19 @@
+{
+  "number": 6,
+  "rank": 6,
+  "date": "2026-12-04",
+  "slug": "006-design-an-ab-test",
+  "question": "How would you design an A/B test? Walk through hypothesis, metric, sample size and duration.",
+  "short_title": "Designing an A/B test (and the unit of randomisation)",
+  "topic": "experimentation",
+  "roles": [
+    "analyst",
+    "scientist"
+  ],
+  "tier": 1,
+  "tracks": [
+    "data-analyst",
+    "data-scientist",
+    "statistics"
+  ]
+}
