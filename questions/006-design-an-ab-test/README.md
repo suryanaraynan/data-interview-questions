@@ -1,6 +1,8 @@
 # Q-006: How would you design an A/B test? Walk through hypothesis, metric, sample size and duration.
 
 <!-- NAV:START -->
+> **Prep pages:** [Data Analyst (DA)](../../prep/data-analyst.md) · [Data Scientist (DS)](../../prep/data-scientist.md) · [Statistics & Experimentation (Stats)](../../prep/statistics.md)  
+> **More Experimentation & A/B testing:** ← (first) · (latest) → · [all questions](../../README.md#prep-by-interview-type)
 <!-- NAV:END -->
 
 **Roles:** Analyst · Scientist · **Topic:** Experimentation (A/B test design, power) · **How often it's asked:** Tier 1. It appears in both Exponent's data-science interview list (#5) and Interview Query's data-science question list (#79); sources are in [`questions.json`](../../questions.json).

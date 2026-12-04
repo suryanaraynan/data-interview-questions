@@ -2,14 +2,14 @@
 
 Probability, inference, hypothesis tests and experiment design.
 
-**1 of 22 questions answered** · **0 case files** · Tier 1 = asked most often, so start there.
+**2 of 22 questions answered** · **0 case files** · Tier 1 = asked most often, so start there.
 
 ← [All interview types](../README.md#prep-by-interview-type)
 
 ## Start here: most-asked (tier 1)
 
 - [What is a p-value? Explain it to a non-technical person.](../questions/002-what-is-a-p-value/)
-- How would you design an A/B test? Walk through hypothesis, metric, sample size and duration. *(answer coming)*
+- [How would you design an A/B test? Walk through hypothesis, metric, sample size and duration.](../questions/006-design-an-ab-test/)
 - Tell me about a time you made a mistake. *(answer coming)*
 - Type I vs Type II errors: what are they, and which is worse for a given business problem? *(answer coming)*
 - Mean vs median: which do you report for skewed data like salaries or house prices? *(answer coming)*
@@ -36,7 +36,7 @@ Probability, inference, hypothesis tests and experiment design.
 
 ### Experimentation & A/B testing
 
-- How would you design an A/B test? Walk through hypothesis, metric, sample size and duration. *(answer coming)* · tier 1
+- [How would you design an A/B test? Walk through hypothesis, metric, sample size and duration.](../questions/006-design-an-ab-test/) · tier 1
 - How do you choose the sample size for an experiment? *(answer coming)* · tier 2
 - What can go wrong in an A/B test? (peeking, novelty effect, network effects, multiple testing) *(answer coming)* · tier 2
 - When can't you run an A/B test, and what do you do instead? *(answer coming)* · tier 2

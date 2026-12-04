@@ -26,13 +26,13 @@ Role coverage: **Analyst** (SQL, metrics, BI), **Scientist** (stats, experiments
 
 | Interview | Questions answered | Case files | Prep page |
 |---|---:|---:|---|
-| Data Analyst (DA) | 4 / 60 | 0 | [Open](prep/data-analyst.md) |
-| Data Scientist (DS) | 5 / 76 | 0 | [Open](prep/data-scientist.md) |
+| Data Analyst (DA) | 5 / 60 | 0 | [Open](prep/data-analyst.md) |
+| Data Scientist (DS) | 6 / 76 | 0 | [Open](prep/data-scientist.md) |
 | Data Engineer (DE) | 3 / 51 | 0 | [Open](prep/data-engineer.md) |
 | ML / AI Engineer (ML) | 1 / 40 | 0 | [Open](prep/ml-engineer.md) |
-| Statistics & Experimentation (Stats) | 1 / 22 | 0 | [Open](prep/statistics.md) |
+| Statistics & Experimentation (Stats) | 2 / 22 | 0 | [Open](prep/statistics.md) |
 
-### Answered so far: 5
+### Answered so far: 6
 
 **SQL**
 
@@ -47,6 +47,12 @@ Role coverage: **Analyst** (SQL, metrics, BI), **Scientist** (stats, experiments
 | # | Question | Tracks | Tier |
 |---:|---|---|:---:|
 | 002 | [What is a p-value? Explain it to a non-technical person.](questions/002-what-is-a-p-value/) | `DA` `DS` `Stats` | 1 |
+
+**Experimentation & A/B testing**
+
+| # | Question | Tracks | Tier |
+|---:|---|---|:---:|
+| 006 | [How would you design an A/B test? Walk through hypothesis, metric, sample size and duration.](questions/006-design-an-ab-test/) | `DA` `DS` `Stats` | 1 |
 
 **Machine learning**
 
